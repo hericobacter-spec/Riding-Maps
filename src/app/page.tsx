@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useCallback, useEffect } from "react";
+import Link from "next/link";
 import MapContainer from "@/components/map/MapContainer";
 import PlaceSearch from "@/components/PlaceSearch";
 import StopList from "@/components/StopList";
@@ -363,6 +364,9 @@ export default function Home() {
     <div className="flex h-[100dvh] flex-col bg-gray-100">
       <header className="flex items-center gap-2 border-b bg-white px-3 py-2 shadow-sm shrink-0 md:gap-4 md:px-4">
         <h1 className="text-base font-bold text-gray-800 shrink-0 md:text-lg">Riding Maps</h1>
+        <Link href="/webtoon" className="shrink-0 text-xs font-medium text-fuchsia-700">
+          밤의 여자
+        </Link>
         {activeJourney && (
           <input
             type="text"
