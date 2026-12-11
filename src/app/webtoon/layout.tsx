@@ -23,6 +23,7 @@ const display = Song_Myung({
 
 const impact = Black_Han_Sans({
   weight: "400",
+  subsets: ["latin"],
   variable: "--font-wt-impact",
   display: "swap",
 });
